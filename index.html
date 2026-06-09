@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SIM Cards Manager</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>SIM Cards Management System</h1>
+
+<div class="stats">
+
+<div class="card">
+<h3>Total SIMs</h3>
+<span id="totalSims">0</span>
+</div>
+
+<div class="card">
+<h3>Total Usage</h3>
+<span id="totalUsage">0</span>
+</div>
+
+</div>
+
+</header>
+
+<div class="controls">
+
+<input
+type="text"
+id="search"
+placeholder="Search Number..."
+>
+
+<select id="company">
+<option value="Vodafone">Vodafone</option>
+<option value="Vodafone / Rafeeq">Vodafone / Rafeeq</option>
+<option value="Orange">Orange</option>
+</select>
+
+<input type="text" id="serial" placeholder="Serial">
+
+<input type="text" id="number" placeholder="Number">
+
+<button onclick="addSim()">
+Add SIM
+</button>
+
+</div>
+
+<div class="tabs">
+
+<button class="tab active" onclick="filterCompany('all',event)">
+  All
+</button>
+
+<button class="tab" onclick="filterCompany('Vodafone',event)">
+  Vodafone
+</button>
+
+<button class="tab" onclick="filterCompany('Vodafone / Rafeeq',event)">
+  Rafeeq
+</button>
+
+<button class="tab" onclick="filterCompany('Orange',event)">
+  Orange
+</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Company</th>
+<th>Serial</th>
+<th>Number</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Total</th>
+<th>Delete</th>
+</tr>
+
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

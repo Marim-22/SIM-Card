@@ -1,0 +1,259 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    min-height:100vh;
+    padding:30px;
+}
+
+.container{
+    max-width:1400px;
+    margin:auto;
+}
+
+/* Header */
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#1f2937;
+    font-size:2rem;
+    font-weight:700;
+}
+
+/* Statistics */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#6b7280;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.card span{
+    font-size:32px;
+    font-weight:700;
+    color:#dc2626;
+}
+
+/* Controls */
+
+.controls{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:25px;
+}
+
+.controls input,
+.controls select{
+    flex:1;
+    min-width:180px;
+    padding:12px 15px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    outline:none;
+    transition:.3s;
+}
+
+.controls input:focus,
+.controls select:focus{
+    border-color:#2563eb;
+}
+
+.controls button{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.controls button:hover{
+    transform:scale(1.05);
+}
+
+/* Tabs */
+
+.tabs{
+    display:flex;
+    gap:12px;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.tab{
+    background:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.tab:hover{
+    transform:translateY(-2px);
+}
+
+.tab.active{
+    background:#2563eb;
+    color:white;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:20px;
+    background:white;
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+thead{
+    background:#111827;
+    color:white;
+}
+
+th{
+    padding:18px;
+    font-size:14px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #f1f1f1;
+}
+
+tbody tr{
+    transition:.3s;
+}
+
+tbody tr:hover{
+    background:#f8fafc;
+}
+
+/* Inputs inside table */
+
+td input{
+    width:70px;
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    text-align:center;
+}
+
+td input:focus{
+    border-color:#2563eb;
+    outline:none;
+}
+
+/* Total */
+
+.total{
+    font-weight:bold;
+    color:white;
+    background:#10b981;
+}
+
+/* Delete Button */
+
+.deleteBtn{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.deleteBtn:hover{
+    background:#dc2626;
+}
+
+/* Company Colors */
+
+.vodafone{
+    border-left:5px solid #e60000;
+}
+
+.orange{
+    border-left:5px solid #ff7b00;
+}
+
+.rafeeq{
+    border-left:5px solid #2563eb;
+}
+
+/* Search */
+
+#search{
+    font-weight:500;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    body{
+        padding:15px;
+    }
+
+    .controls{
+        flex-direction:column;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    .tabs{
+        justify-content:center;
+    }
+
+    h1{
+        font-size:1.6rem;
+    }
+}
